@@ -1,8 +1,8 @@
 ## Run Locally (Steps)
 
-1) **Unzip / clone and go to project**
+1) **Install dependency**
 ```bash
-cd ksense-assessment
+npm install
 
 Check Node version (needs 18+)
 node -v
